@@ -98,3 +98,8 @@ Personal development log — notes, findings, and ongoing work.
 ## 2026-12-02
 - Updated CI cache strategy
 - Resolved deprecation warnings
+
+## 2026-12-02
+- Checked for memory leaks in long-running path
+- Fixed off-by-one error in loop
+- Updated .gitignore to exclude build artifacts
