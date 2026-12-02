@@ -103,3 +103,8 @@ Personal development log — notes, findings, and ongoing work.
 - Checked for memory leaks in long-running path
 - Fixed off-by-one error in loop
 - Updated .gitignore to exclude build artifacts
+
+## 2026-12-02
+- Updated CI cache strategy
+- Added basic usage examples to README
+- Updated .gitignore to exclude build artifacts
