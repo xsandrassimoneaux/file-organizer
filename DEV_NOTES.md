@@ -108,3 +108,6 @@ Personal development log — notes, findings, and ongoing work.
 - Updated CI cache strategy
 - Added basic usage examples to README
 - Updated .gitignore to exclude build artifacts
+
+## 2026-12-23
+- Noted known limitation in docs
